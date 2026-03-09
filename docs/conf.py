@@ -8,13 +8,9 @@ sys.path.insert(0, os.path.abspath(".."))
 
 # -- Project information
 
-project = 'fortiapipy'
-copyright = '(c)2026, The Network Entropologist'
-author = 'The Network Entropologist'
+project = 'zabbix-proxy'copyright = '(c)<attribute 'year' of 'datetime.date' objects>, The Network Entropologist'author = 'The Network Entropologist'
 
-release = '1.5'
-version = '1.5.2'
-
+release = '0.1'version = '0.1.0'
 # -- General configuration
 
 extensions = [

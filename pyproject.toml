@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "netbox-proxmox-ingester"
+name = "zabbix-proxy"
 version = "0.1.0"
-description = "A NetBox plugin backend library for importing VMs and IPs"
+description = "A collection of useful Zabbix Proxy images"
 authors = [
     { name = "The Network Entropologist"}
 ]
