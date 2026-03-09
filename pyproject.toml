@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netbox-proxmox-ingester"
+version = "0.1.0"
+description = "A NetBox plugin backend library for importing VMs and IPs"
+authors = [
+    { name = "The Network Entropologist"}
+]
+license = { text = "Apache-2.0" }
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "proxmoxer==2.2.0",
+    "pynetbox==7.5.0",
+]
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+select = ["E", "F", "I"]
+ignore = []
+fix = true
+
+[project.scripts]
+netbox-vm-importer = "cli:main"

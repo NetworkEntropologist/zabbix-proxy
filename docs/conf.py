@@ -1,0 +1,49 @@
+# Configuration file for the Sphinx documentation builder.
+
+import os
+import sys
+
+# Make sure the package root is on sys.path
+sys.path.insert(0, os.path.abspath(".."))
+
+# -- Project information
+
+project = 'fortiapipy'
+copyright = '(c)2026, The Network Entropologist'
+author = 'The Network Entropologist'
+
+release = '1.5'
+version = '1.5.2'
+
+# -- General configuration
+
+extensions = [
+    'sphinx.ext.duration',
+    'sphinx.ext.doctest',
+    'sphinx.ext.autodoc',
+    'sphinx.ext.autosummary',
+    'sphinx.ext.intersphinx',
+    'myst_parser',
+]
+
+intersphinx_mapping = {
+    'python': ('https://docs.python.org/3/', None),
+    'sphinx': ('https://www.sphinx-doc.org/en/master/', None),
+}
+intersphinx_disabled_domains = ['std']
+
+source_suffix = {
+    '.rst': 'restructuredtext',
+    '.txt': 'markdown',
+    '.md': 'markdown',
+}
+
+
+templates_path = ['_templates']
+
+# -- Options for HTML output
+
+html_theme = 'sphinx_rtd_theme'
+
+# -- Options for EPUB output
+epub_show_urls = 'footnote'
